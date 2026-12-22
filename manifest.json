@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "T26 JEO Code Blue Timer",
+  "short_name": "Code Blue",
+  "description": "Code blue timer with ACLS, PALS and AED modes, weight-based doses and mL to draw up.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0a111b",
+  "lang": "en",
+  "categories": ["medical", "utilities"],
+  "icons": [
+    { "src": "icons/t26jeo-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/t26jeo-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/t26jeo-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
